@@ -1,0 +1,34 @@
+[
+    {
+        "data": "2026-12-23T16:04:34.352629",
+        "azuis": [
+            2,
+            4,
+            6
+        ],
+        "vermelhos": [
+            1,
+            3,
+            5
+        ],
+        "total_azul": 12,
+        "total_vermelho": 9,
+        "resultado": "PLAYER"
+    },
+    {
+        "data": "2026-12-24T01:41:03.032256",
+        "azuis": [
+            2,
+            4,
+            6
+        ],
+        "vermelhos": [
+            1,
+            3,
+            5
+        ],
+        "total_azul": 12,
+        "total_vermelho": 9,
+        "resultado": "PLAYER"
+    }
+]
